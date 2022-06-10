@@ -6,11 +6,17 @@
 * 지정된 커밋 메세지 사용, 추가 내용 밑줄에 기록
 
 수정 . message  : 의미 없는 실수 수정  
+
 fix . message  :  예상치 못한 에러 수정
+
 update . message  : 전반적인 build up
+
 delete . message : 파일 삭제
+
 move . message  : 경로 이동
+
 merge . message : 병합 메세지
+
 
 ## Redux 
 * 미들웨어 함수명 시작은 __
