@@ -9,6 +9,8 @@
 
 fix . message  :  예상치 못한 에러 수정
 
+add . message : CSS 컴포넌트 추가
+
 update . message  : 전반적인 build up
 
 delete . message : 파일 삭제
